@@ -119,8 +119,8 @@ Needs Linux or WSL2, Python 3.10+, Docker, and OpenClaw with a model provider
 you have configured.
 
 ```bash
-git clone <this repo> && cd billbox
-TELEGRAM_BOT_TOKEN=... TELEGRAM_USER_ID=... ./scripts/setup.sh
+git clone https://github.com/mohammedpithapur/billbox.git && cd billbox
+TELEGRAM_BOT_TOKEN=... TELEGRAM_USER_ID=... bash scripts/setup.sh
 billbox-admin accounts add torrent_power <your account number>
 ```
 
@@ -137,7 +137,7 @@ billbox redteam
 ```
 
 Try the real sandbox with a scripted stand-in model (free):
-`./scripts/try_real_reader.sh`.
+`bash scripts/try_real_reader.sh`.
 
 ## Honest limits
 
