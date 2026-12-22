@@ -1,0 +1,108 @@
+{
+  "vendor": "mgvcl",
+  "name": "Madhya Gujarat Vij Company Ltd (MGVCL), residential RGP, FY 2026-27",
+  "slab_method": "telescopic",
+  "energy_slabs_per_month": [
+    {
+      "upto": 50,
+      "rate": 3.05
+    },
+    {
+      "upto": 100,
+      "rate": 3.5
+    },
+    {
+      "upto": 250,
+      "rate": 4.15
+    },
+    {
+      "upto": null,
+      "rate": 5.2
+    }
+  ],
+  "energy_slabs_per_month_by_area": {
+    "urban": [
+      {
+        "upto": 50,
+        "rate": 3.05
+      },
+      {
+        "upto": 100,
+        "rate": 3.5
+      },
+      {
+        "upto": 250,
+        "rate": 4.15
+      },
+      {
+        "upto": null,
+        "rate": 5.2
+      }
+    ],
+    "rural": [
+      {
+        "upto": 50,
+        "rate": 2.65
+      },
+      {
+        "upto": 100,
+        "rate": 3.1
+      },
+      {
+        "upto": 250,
+        "rate": 3.75
+      },
+      {
+        "upto": null,
+        "rate": 4.9
+      }
+    ]
+  },
+  "fixed_charge_per_month": {
+    "single_phase": 15,
+    "three_phase": 70
+  },
+  "fixed_charge_by_load_kw": [
+    [
+      2,
+      15
+    ],
+    [
+      4,
+      25
+    ],
+    [
+      6,
+      45
+    ],
+    [
+      null,
+      70
+    ]
+  ],
+  "fppas_default_per_unit": 2.45,
+  "fppas_plausible_range": [
+    1.0,
+    5.0
+  ],
+  "fppas_published_per_unit": [
+    2.3,
+    2.45
+  ],
+  "electricity_duty_percent": 15,
+  "duty_base": "energy + fixed - tod_discount + fppas + fppas_variable",
+  "notes": [
+    "Post-paid RGP rates, non-BPL, from the GERC tariff schedule for DGVCL, MGVCL, PGVCL and UGVCL w.e.f. 01.04.2026.",
+    "Slabs are on total monthly consumption; the schedule lets the licensee pick the billing period and adjust rates to it.",
+    "FPPAS Rs 2.30 per unit for Apr-Jun 2026 and Rs 2.45 from 1 Jul 2026 (GUVNL letter of 3 Sep 2026, as reported). A separate 3.99% variable surcharge is reported on top; how it is printed on a bill is not yet verified.",
+    "Checked 22 Dec 2026 against one real MGVCL RGPU bill (Nov 2026, numbers only): monthly billing period; energy telescopic as above; fixed charge by connected load; FPPAS Rs 2.45 per unit; a 3.99% fuel adjustment on (fixed + energy + FPPAS); a smart-meter time-of-day discount of Rs 0.60 per unit used 11:00-17:00; electricity duty 15% on (fixed + energy - discount + FPPAS + fuel adjustment). Every line matched to the paisa.",
+    "The amount checked is this bill's charges for the period. Arrears, earlier payments and the net payable are separate lines on the bill."
+  ],
+  "sources": [
+    "https://gercin.org/wp-content/uploads/2026/03/Tariff-Schedule-of-DGVCL-MGVCL-PGVCL-UGVCL-w.e.f.-01.04.2026.pdf",
+    "https://gercin.org/wp-content/uploads/2026/03/MGVCL-2582-2025-Tariff-Order-for-FY-2026-27-dtd.-25.03.2026.pdf",
+    "https://deshgujarat.com/2026/10/23/gujarat-electricity-bills-to-rise-with-3-99-additional-surcharge/"
+  ],
+  "fppas_variable_percent": 3.99,
+  "tod_discount_per_unit": 0.6
+}

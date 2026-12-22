@@ -1,0 +1,47 @@
+{
+  "vendor": "torrent_power",
+  "label": "Torrent Power, Ahmedabad and Gandhinagar, residential (RGP)",
+  "financial_year": "2026-27",
+  "effective_from": "2026-04-01",
+  "slab_method": "telescopic",
+  "energy_slabs_per_month": [
+    {
+      "upto": 50,
+      "rate": 3.2
+    },
+    {
+      "upto": 200,
+      "rate": 3.95
+    },
+    {
+      "upto": null,
+      "rate": 5.0
+    }
+  ],
+  "fixed_charge_per_month": {
+    "single_phase": 25,
+    "three_phase": 65
+  },
+  "fppas_default_per_unit": 3.72,
+  "fppas_plausible_range": [
+    2.0,
+    6.0
+  ],
+  "electricity_duty_percent": 15,
+  "duty_base": "energy + fixed + fppas",
+  "notes": [
+    "Slab rates and fixed charges: GERC tariff schedule for Torrent Power (Ahmedabad), w.e.f. 1 Apr 2026.",
+    "FPPAS default is the FY 2026-27 base. Real bills print the quarter's FPPAS; BillBox uses the printed rate when it is in the plausible range.",
+    "Electricity duty base (whether it includes fixed charge and FPPAS) is our reading of the Gujarat Electricity Duty Act. Check against a real bill.",
+    "Billing cycle (monthly or every two months) is not confirmed. BillBox scales slab limits and the fixed charge by the months in the bill period.",
+    "fppas_published_per_unit lists rates confirmed from the regulator; a bill printing any other rate is held until a person adds it."
+  ],
+  "sources": {
+    "tariff_schedule": "https://gercin.org/wp-content/uploads/2026/03/Tariff-Schedule-of-TPL-DA-w.e.f.-01.04.2026.pdf",
+    "tariff_order": "https://gercin.org/wp-content/uploads/2026/03/TPL-D-A-2585-2025-Tariff-Order-of-FY-2026-27-dtd.-25.03.2026.pdf",
+    "electricity_duty_act": "https://www.indiacode.nic.in/bitstream/123456789/4362/1/gujaratelectricitydutyact.pdf"
+  },
+  "fppas_published_per_unit": [
+    3.72
+  ]
+}

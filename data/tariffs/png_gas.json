@@ -1,0 +1,11 @@
+{
+  "vendor": "png_gas",
+  "label": "Domestic piped gas (PNG), flat rate per SCM including VAT",
+  "slab_method": "flat",
+  "rate_per_scm_incl_tax": 53.22,
+  "notes": [
+    "Default rate is Gujarat Gas (now Gujarat Energy) domestic PNG, Sep 2026 price card. Set your own supplier's rate: Ahmedabad city may be served by a different company.",
+    "Bills come every two months."
+  ],
+  "sources": {"price_breakup": "https://www.gujarat-energy.com/pdf/png_domestic_png_price_breakup.pdf"}
+}
