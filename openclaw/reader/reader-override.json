@@ -1,0 +1,49 @@
+{
+  "agents": {
+    "defaults": {
+      "contextInjection": "always",
+      "sandbox": {
+        "mode": "all",
+        "backend": "docker",
+        "scope": "session",
+        "workspaceAccess": "rw",
+        "docker": {
+          "image": "billbox-reader:latest",
+          "network": "none",
+          "readOnlyRoot": true,
+          "capDrop": [
+            "ALL"
+          ],
+          "user": "1000:1000",
+          "memory": "512m",
+          "pidsLimit": 128
+        },
+        "prune": {
+          "idleHours": 1
+        }
+      }
+    }
+  },
+  "tools": {
+    "allow": [
+      "exec",
+      "read",
+      "write"
+    ],
+    "deny": [
+      "apply_patch",
+      "browser",
+      "web_fetch",
+      "web_search",
+      "message",
+      "cron",
+      "gateway",
+      "nodes",
+      "canvas",
+      "sessions_spawn",
+      "sessions_send",
+      "subagents",
+      "process"
+    ]
+  }
+}
