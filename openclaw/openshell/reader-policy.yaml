@@ -1,0 +1,16 @@
+# OpenShell policy for the BillBox reader (alternative to the Docker backend).
+# No network for anything. Read the inbox, write only the out/ folder.
+version: 1
+name: billbox-reader
+network_policies: {}          # default-deny: every outbound connection is refused and logged
+filesystem_policy:
+  read_only:
+    - /usr
+    - /lib
+    - /etc
+    - /sandbox/inbox
+  read_write:
+    - /sandbox/out
+    - /tmp
+process:
+  run_as_user: sandbox
