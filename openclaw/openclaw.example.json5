@@ -1,0 +1,29 @@
+// BillBox: merge these keys into ~/.openclaw/openclaw.json (setup.sh does it for you).
+// Your model provider and its key stay as you configured them.
+{
+  agents: {
+    entries: {
+      billbox: {
+        workspace: "~/.openclaw/workspace-billbox",
+        // The planner never touches files: it only runs the billbox command.
+        tools: {
+          allow: ["exec"],
+          deny: ["read", "write", "edit", "apply_patch", "browser", "web_fetch", "web_search",
+                 "process", "sessions_spawn", "sessions_send", "nodes", "canvas", "gateway"],
+          exec: { mode: "allowlist" },
+        },
+      },
+    },
+  },
+  bindings: [
+    { agentId: "billbox", match: { channel: "telegram", accountId: "*" } },
+  ],
+  channels: {
+    telegram: {
+      enabled: true,
+      botToken: "${TELEGRAM_BOT_TOKEN}",
+      dmPolicy: "allowlist",
+      allowFrom: ["${TELEGRAM_USER_ID}"],
+    },
+  },
+}
