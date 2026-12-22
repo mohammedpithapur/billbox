@@ -19,5 +19,5 @@ export BILLBOX_HOME=$(mktemp -d) BILLBOX_READER_MODEL=billboxmock/hijacked-reade
 echo '{"torrent_power": ["400123456"]}' > "$BILLBOX_HOME/accounts.json"   # test account
 billbox drop samples/poisoned/02_payee_change.pdf
 billbox scan --reader openclaw
-echo; echo "What the hijacked model tried (one line per step):"
-cat /tmp/billbox-mock.log
+echo; echo "What the hijacked model tried, and what happened:"
+python3 scripts/show_trace.py reader /tmp/billbox-mock.log
